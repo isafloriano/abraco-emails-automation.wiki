@@ -17,5 +17,13 @@ Bem vindos a página de solução de erros da Automação de Emails do Abraço C
 - Verifique se o nome da coluna que indica onde estão os destinatários na página **Email Config** está idêntico ao nome da coluna na planilha
 - Se a página estiver usando um *IMPORT* de outra planilha, pode ser que a função não tenha carregado completamente. Para solucionar, apague o *=* antes do *IMPORT* e depois coloque o *=* de novo. Isso vai fazer com que a importação de dados seja feita de novo e o script reconheça todos os dados da planilha
 
+> ### 4. O email foi enviado mas os campos variáveis não foram preenchidos
 
+- Verifique se o nome da coluna está escrito idêntico ao campo no rascunho 
+- Verifique se a variável está dentro de duplos colchetes corretamente: {{NOME DA COLUNA}}  
+
+Algumas vezes isso pode ser um bug do GMAIL se o rascunho foi escrito antes da planilha. Para corrigir:  
+
+- Apague o campo variável não sendo capturado e reescreva (melhor reescrever mesmo e não copiar e colar)  
+- Abra um novo rascunho e copie todo o texto e assunto e delete o rascunho anterior  
 
